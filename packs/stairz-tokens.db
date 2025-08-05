@@ -1,0 +1,16 @@
+{
+  "_id": "stairz-ladder-token",
+  "name": "Scala StairZ",
+  "type": "npc",
+  "img": "modules/stairz/icons/ladder.png",
+  "prototypeToken": {
+    "name": "Scala",
+    "img": "modules/stairz/icons/ladder.png",
+    "flags": {
+      "stairz": {
+        "isStair": true,
+        "locked": false
+      }
+    }
+  }
+}

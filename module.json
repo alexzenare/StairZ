@@ -1,0 +1,33 @@
+{
+  "id": "stairz",
+  "title": "StairZ",
+  "description": "A Foundry VTT module that adds teleporting ladder tokens to move players between scenes.",
+  "version": "0.3.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13",
+    "maximum": "13"
+  },
+  "authors": [
+    {
+      "name": "alexzenare",
+      "url": "https://github.com/alexzenare",
+      "email": ""
+    }
+  ],
+  "scripts": [
+    "scripts/stairz.js"
+  ],
+  "packs": [
+    {
+      "name": "stairz-tokens",
+      "label": "StairZ Tokens",
+      "path": "packs/stairz-tokens.db",
+      "type": "Actor",
+      "system": "dnd5e"
+    }
+  ],
+  "url": "https://github.com/alexzenare/stairz",
+  "manifest": "https://raw.githubusercontent.com/alexzenare/stairz/main/module.json",
+  "download": "https://github.com/alexzenare/stairz/archive/refs/heads/main.zip"
+}
